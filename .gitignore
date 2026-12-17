@@ -1,0 +1,17 @@
+node_modules/
+.next/
+dist/
+build/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Common generated output
+coverage/
+out/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
